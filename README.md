@@ -5,7 +5,7 @@
 MarketPulse is an educational B2B Account-Based Marketing (ABM) and go-to-market intelligence platform built on the MERN stack. Inspired by platforms like Demandbase, it helps B2B revenue teams track prospect accounts, capture website buyer engagement, compute buying intent scores, orchestrate targeted marketing campaigns, manage leads and follow-up tasks, receive real-time notifications, and monitor performance through role-aware analytics dashboards.
 
 > [!NOTE]
-> **Project Status:** Currently in **Phase 0 (Repository Audit and Project Planning)**. Application source code (`client/`, `server/`, `demo-website/`) has not been implemented yet; this repository currently contains architecture, database, RBAC, API convention, and planning documentation.
+> **Project Status:** **Phase 1 (Project Foundation & Environment Setup) Complete.** The `server/` Express/Mongoose API foundation and `client/` Vite + React + Tailwind CSS foundation are scaffolded and verified; domain models and business modules are scheduled across Phases 2–11.
 
 ---
 
@@ -109,41 +109,56 @@ MarketPulse/
 
 ## Installation & Setup
 
-> [!IMPORTANT]
-> **Setup Status:** Application packages (`client`, `server`, `demo-website`) will be scaffolded in **Phase 1**. The commands below document the target setup workflow and prerequisites.
-
 ### Prerequisites
 - Node.js `>= 20.x` (verified locally: `v26.1.0`)
 - npm `>= 10.x` (verified locally: `11.13.0`)
-- MongoDB (MongoDB Atlas URI or local MongoDB Community Server)
+- MongoDB (MongoDB Atlas URI or local MongoDB Community Server for persistent dev runtime)
 - Git
 
 ### Environment Variable Configuration
-Once Phase 1 is complete, copy `.env.example` to `.env` in `server/` and `client/` (never commit `.env` files) and configure:
-- `PORT`, `NODE_ENV`, `MONGO_URI`
-- `JWT_SECRET`, `JWT_EXPIRES_IN`
-- `CLIENT_ORIGIN`, `DEMO_SITE_ORIGIN`
-- `VITE_API_URL`, `VITE_SOCKET_URL`
+Copy the example templates and never commit real `.env` files:
+```bash
+cp server/.env.example server/.env
+cp client/.env.example client/.env
+```
+Root [.env.example](.env.example) documents all variables (`NODE_ENV`, `PORT`, `MONGO_URI`, `JWT_SECRET`, `JWT_EXPIRES_IN`, `CLIENT_ORIGIN`, `DEMO_SITE_ORIGIN`, `VITE_API_URL`, `VITE_SOCKET_URL`).
 
-### Frontend, Backend & Database Setup
-*(To be populated with exact verified commands in Phase 1.)*
+### Install Dependencies
+```bash
+npm install
+npm --prefix server install
+npm --prefix client install
+```
 
 ### Development Commands
-*(To be populated with verified workspace scripts in Phase 1.)*
+```bash
+npm run dev          # Run Express backend (:5000) and Vite React frontend (:5173) concurrently
+npm run dev:server   # Run backend only with nodemon
+npm run dev:client   # Run frontend only with Vite
+npm run build        # Build production frontend bundle
+npm run lint         # Run ESLint across server and client
+npm run format:check # Verify Prettier formatting
+```
 
 ---
 
 ## API Documentation
 
-- REST conventions, standard response envelopes, error codes, and planned endpoints are documented in [docs/API_DOCUMENTATION.md](docs/API_DOCUMENTATION.md).
+- REST conventions, standard response envelopes, error codes, and implemented/planned endpoints are documented in [docs/API_DOCUMENTATION.md](docs/API_DOCUMENTATION.md).
+- Implemented in Phase 1: `GET /api/v1/health` (returns API status, environment, uptime, and sanitized MongoDB connection state).
 - A Postman collection will be added under `postman/` during Phase 12.
 
 ---
 
 ## Testing Instructions
 
-- Automated testing strategy (unit, integration, RBAC security, component, and E2E workflows) is defined in [docs/TESTING_STRATEGY.md](docs/TESTING_STRATEGY.md).
-- Test execution commands will be added once the test suites are configured in Phases 1–2.
+- Automated testing strategy is defined in [docs/TESTING_STRATEGY.md](docs/TESTING_STRATEGY.md).
+- Run test suites:
+```bash
+npm test             # Run backend Jest + Supertest and frontend Vitest suites
+npm run test:server  # Backend tests (uses mongodb-memory-server)
+npm run test:client  # Frontend React Testing Library tests
+```
 
 ---
 

@@ -66,18 +66,18 @@
 
 ## 2. Planned Endpoint Directory
 
-| Phase | Domain | Planned Endpoints |
-|---|---|---|
-| **1** | Health | `GET /api/v1/health` |
-| **4** | Auth & Profile | `POST /api/v1/auth/register`, `POST /api/v1/auth/login`, `POST /api/v1/auth/logout`, `GET /api/v1/auth/me`, `PATCH /api/v1/auth/me`, `PATCH /api/v1/auth/password` |
-| **4** | Users (Admin / Team) | `GET /api/v1/users`, `POST /api/v1/users`, `GET /api/v1/users/:id`, `PATCH /api/v1/users/:id`, `DELETE /api/v1/users/:id` |
-| **5** | Companies | `GET /api/v1/companies`, `POST /api/v1/companies`, `GET /api/v1/companies/:id`, `PATCH /api/v1/companies/:id`, `DELETE /api/v1/companies/:id` |
-| **6** | Contacts | `GET /api/v1/contacts`, `POST /api/v1/contacts`, `GET /api/v1/contacts/:id`, `PATCH /api/v1/contacts/:id`, `DELETE /api/v1/contacts/:id` |
-| **6** | Leads | `GET /api/v1/leads`, `POST /api/v1/leads`, `GET /api/v1/leads/:id`, `PATCH /api/v1/leads/:id`, `PATCH /api/v1/leads/:id/assign`, `PATCH /api/v1/leads/:id/status`, `POST /api/v1/leads/:id/notes`, `DELETE /api/v1/leads/:id` |
-| **7–8** | Activities & Intent | `POST /api/v1/activities/track`, `GET /api/v1/activities`, `GET /api/v1/companies/:id/activities`, `GET /api/v1/companies/:id/intent-breakdown`, `GET /api/v1/settings/intent-rules` |
-| **9** | Campaigns | `GET /api/v1/campaigns`, `POST /api/v1/campaigns`, `GET /api/v1/campaigns/:id`, `PATCH /api/v1/campaigns/:id`, `DELETE /api/v1/campaigns/:id`, `POST /api/v1/campaigns/:id/accounts`, `DELETE /api/v1/campaigns/:id/accounts/:companyId`, `GET /api/v1/campaigns/:id/analytics` |
-| **10** | Analytics | `GET /api/v1/analytics/dashboard` |
-| **11** | Tasks | `GET /api/v1/tasks`, `POST /api/v1/tasks`, `GET /api/v1/tasks/:id`, `PATCH /api/v1/tasks/:id`, `PATCH /api/v1/tasks/:id/status`, `DELETE /api/v1/tasks/:id` |
-| **11** | Notifications | `GET /api/v1/notifications`, `PATCH /api/v1/notifications/:id/read`, `PATCH /api/v1/notifications/read-all` |
+| Phase | Domain | Endpoints | Status |
+|---|---|---|---|
+| **1** | Health | `GET /api/v1/health` | **Implemented** |
+| **4** | Auth & Profile | `POST /api/v1/auth/register`, `POST /api/v1/auth/login`, `POST /api/v1/auth/logout`, `GET /api/v1/auth/me`, `PATCH /api/v1/auth/me`, `PATCH /api/v1/auth/password` | Planned |
+| **4** | Users (Admin / Team) | `GET /api/v1/users`, `POST /api/v1/users`, `GET /api/v1/users/:id`, `PATCH /api/v1/users/:id`, `DELETE /api/v1/users/:id` | Planned |
+| **5** | Companies | `GET /api/v1/companies`, `POST /api/v1/companies`, `GET /api/v1/companies/:id`, `PATCH /api/v1/companies/:id`, `DELETE /api/v1/companies/:id` | Planned |
+| **6** | Contacts | `GET /api/v1/contacts`, `POST /api/v1/contacts`, `GET /api/v1/contacts/:id`, `PATCH /api/v1/contacts/:id`, `DELETE /api/v1/contacts/:id` | Planned |
+| **6** | Leads | `GET /api/v1/leads`, `POST /api/v1/leads`, `GET /api/v1/leads/:id`, `PATCH /api/v1/leads/:id`, `PATCH /api/v1/leads/:id/assign`, `PATCH /api/v1/leads/:id/status`, `POST /api/v1/leads/:id/notes`, `DELETE /api/v1/leads/:id` | Planned |
+| **7–8** | Activities & Intent | `POST /api/v1/activities/track`, `GET /api/v1/activities`, `GET /api/v1/companies/:id/activities`, `GET /api/v1/companies/:id/intent-breakdown`, `GET /api/v1/settings/intent-rules` | Planned |
+| **9** | Campaigns | `GET /api/v1/campaigns`, `POST /api/v1/campaigns`, `GET /api/v1/campaigns/:id`, `PATCH /api/v1/campaigns/:id`, `DELETE /api/v1/campaigns/:id`, `POST /api/v1/campaigns/:id/accounts`, `DELETE /api/v1/campaigns/:id/accounts/:companyId`, `GET /api/v1/campaigns/:id/analytics` | Planned |
+| **10** | Analytics | `GET /api/v1/analytics/dashboard` | Planned |
+| **11** | Tasks | `GET /api/v1/tasks`, `POST /api/v1/tasks`, `GET /api/v1/tasks/:id`, `PATCH /api/v1/tasks/:id`, `PATCH /api/v1/tasks/:id/status`, `DELETE /api/v1/tasks/:id` | Planned |
+| **11** | Notifications | `GET /api/v1/notifications`, `PATCH /api/v1/notifications/:id/read`, `PATCH /api/v1/notifications/read-all` | Planned |
 
 Detailed request/response schemas and curl/Postman examples will be added to this document as each phase is implemented.

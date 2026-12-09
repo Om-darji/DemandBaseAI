@@ -6,6 +6,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+### Added (Phase 1 – Project Foundation & Environment Setup)
+- Configured root `package.json` (`concurrently`, `prettier`), `.gitignore`, `.prettierrc`, `.env.example`, `server/.env.example`, and `client/.env.example`.
+- Scaffolded `server/` Express + Mongoose backend with `config/db.js`, `config/env.js`, centralized `ApiError`/`errorHandler`/`notFoundHandler`, `apiResponse`, `asyncHandler`, security middleware (`helmet`, `cors`, `express-rate-limit`), and `GET /api/v1/health`.
+- Scaffolded `client/` Vite + React + React Router + Axios + Tailwind CSS v4 frontend with `HomePage` health status check.
+- Added ESLint v9 configs for `server/` and `client/`, Jest + Supertest + `mongodb-memory-server` backend tests, and Vitest + React Testing Library frontend tests.
+
 ### Added (Phase 0 – Repository Audit & Project Planning)
 - Initialized `develop` and `docs/phase-0-planning` Git branches.
 - Added comprehensive `README.md` covering problem statement, objectives, planned MERN architecture, demonstration scenario (GemCraft ERP), and roadmap.

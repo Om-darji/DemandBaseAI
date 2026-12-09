@@ -22,8 +22,8 @@
 
 | Phase | Name | Branch | Key Deliverables | Status |
 |---|---|---|---|---|
-| **0** | Repository Audit & Project Planning | `docs/phase-0-planning` | `README.md`, `docs/PROJECT_PLAN.md`, `ARCHITECTURE.md`, `DATABASE_SCHEMA.md`, `ER_DIAGRAM.md`, `ROLE_PERMISSIONS.md`, `API_DOCUMENTATION.md`, `DECISIONS.md`, `TESTING_STRATEGY.md`, `DEPLOYMENT.md`, `DEVELOPMENT_LOG.md`, `CHANGELOG.md`, `CONTRIBUTING.md`, PR template | **Completed (Pending PR Review)** |
-| **1** | Project Foundation & Env Setup | `feature/project-foundation` | `client/` (Vite + React + Tailwind), `server/` (Express + Mongoose + health check + error handler), `.env.example`, `.gitignore`, ESLint/Prettier, verified DB connection | Planned |
+| **0** | Repository Audit & Project Planning | `docs/phase-0-planning` | `README.md`, `docs/PROJECT_PLAN.md`, `ARCHITECTURE.md`, `DATABASE_SCHEMA.md`, `ER_DIAGRAM.md`, `ROLE_PERMISSIONS.md`, `API_DOCUMENTATION.md`, `DECISIONS.md`, `TESTING_STRATEGY.md`, `DEPLOYMENT.md`, `DEVELOPMENT_LOG.md`, `CHANGELOG.md`, `CONTRIBUTING.md`, PR template | **Completed** |
+| **1** | Project Foundation & Env Setup | `feature/project-foundation` | `client/` (Vite + React + Tailwind v4 + Axios), `server/` (Express + Mongoose + health check + error handler), `.env.example`, `.gitignore`, ESLint/Prettier, Jest + Vitest smoke tests | **Completed (Pending PR Review)** |
 | **2** | Database Models & Backend Foundation | `feature/database-models` | All 9 Mongoose models, schema validation, indexes, response utilities, request validators, seed/CRUD smoke tests | Planned |
 | **3** | Frontend Foundation & Design System | `feature/frontend-foundation` | Responsive app shell, sidebar & topbar, reusable UI primitives (Table, Modal, Badge, Card, Form controls), React Router setup, initial dashboard layout | Planned |
 | **4** | Authentication & RBAC | `feature/authentication`, `feature/rbac` | Register, login, logout, `bcrypt`, JWT auth middleware, centralized `authorize` & ownership middleware, profile & password change, protected routes, auth/RBAC tests | Planned |

@@ -32,4 +32,10 @@ Every relevant phase and Phase 12 QA must verify:
 
 ## 3. Verification Commands
 
-*(Exact npm test, lint, and build scripts will be documented here once configured in Phase 1.)*
+```bash
+npm run test:server   # Jest + Supertest + mongodb-memory-server (3/3 passing)
+npm run test:client   # Vitest + React Testing Library (2/2 passing)
+npm run lint          # ESLint across server/ and client/
+npm run format:check  # Prettier formatting verification
+npm run build         # Production Vite build
+```
